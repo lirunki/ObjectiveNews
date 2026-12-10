@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+  <rect width="600" height="300" fill="#fffdf8"/>
+  <text x="300" y="30" text-anchor="middle" font-size="16">Federal funds rate target range</text>
+  <line x1="50" y1="250" x2="550" y2="250" stroke="#1c1914"/>
+  <line x1="50" y1="50" x2="50" y2="250" stroke="#1c1914"/>
+  <polyline points="100,220 200,180 300,140 400,100" fill="none" stroke="#2b4c3f" stroke-width="3"/>
+  <text x="100" y="270" text-anchor="middle" font-size="12">Sep</text>
+  <text x="200" y="270" text-anchor="middle" font-size="12">Oct</text>
+  <text x="300" y="270" text-anchor="middle" font-size="12">Dec</text>
+  <text x="400" y="270" text-anchor="middle" font-size="12">2027 proj</text>
+  <text x="30" y="150" font-size="12" transform="rotate(-90 30 150)">Rate %</text>
+</svg>
