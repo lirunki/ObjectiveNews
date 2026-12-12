@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+  <rect width="600" height="300" fill="#fffdf8"/>
+  <text x="300" y="40" text-anchor="middle" font-family="serif" font-size="18">Senate vote 11 Dec 2026</text>
+  <rect x="100" y="80" width="200" height="40" fill="#2b4c3f"/>
+  <text x="200" y="105" text-anchor="middle" fill="#fff" font-size="14">Yeas 82</text>
+  <rect x="320" y="80" width="40" height="40" fill="#5c564c"/>
+  <text x="340" y="105" text-anchor="middle" fill="#fff" font-size="14">14</text>
+  <text x="300" y="180" text-anchor="middle" font-size="14">Data from NPR and AP contemporaneous reports</text>
+</svg>
