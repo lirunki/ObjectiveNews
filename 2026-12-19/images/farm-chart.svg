@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200">
+  <rect width="100%" height="100%" fill="#f4f1ea"/>
+  <text x="20" y="40" font-family="sans-serif" font-size="16">Senate vote on Farm, Food, and National Security Act of 2026</text>
+  <rect x="50" y="80" width="440" height="40" fill="#2b4c3f"/>
+  <rect x="490" y="80" width="45" height="40" fill="#5c564c"/>
+  <text x="200" y="105" fill="white" font-family="sans-serif">88 Yes</text>
+  <text x="495" y="105" fill="white" font-family="sans-serif" font-size="12">9 No</text>
+  <text x="20" y="150" font-family="sans-serif" font-size="12">Data: Senate roll call, 18 December 2026. Schematic only.</text>
+</svg>
