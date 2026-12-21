@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#f4f1ea"/>
+  <text x="400" y="180" text-anchor="middle" font-family="serif" font-size="22" fill="#1c1914">Palacio de las Cortes — type exterior (fallback)</text>
+  <text x="400" y="220" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5c564c">Esquema local · no es el evento</text>
+</svg>

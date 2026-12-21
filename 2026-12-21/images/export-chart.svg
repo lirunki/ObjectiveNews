@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+  <rect width="600" height="300" fill="#fffdf8" stroke="#d9d0c0"/>
+  <text x="300" y="40" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1c1914">Senate package: unanimous consent 20 Dec 2026</text>
+  <text x="100" y="100" font-family="sans-serif" font-size="14">AI Overwatch + Chip Security + MATCH</text>
+  <text x="100" y="140" font-family="sans-serif" font-size="14">Passed without objection</text>
+  <text x="100" y="180" font-family="sans-serif" font-size="14">House scheduled Monday</text>
+  <text x="100" y="220" font-family="sans-serif" font-size="14">Source: Senate floor / wires</text>
+</svg>
