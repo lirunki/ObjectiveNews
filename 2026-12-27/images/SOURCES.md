@@ -5,6 +5,7 @@
 - Special:FilePath: https://commons.wikimedia.org/wiki/Special:FilePath/Boeing_KC-135A_Stratotanker.jpg
 - License: Public domain (USAF)
 - Fallback: images/cuba-hero.svg
+- Second image: https://commons.wikimedia.org/wiki/File:Cuba-US_map.jpg (location map)
 
 ## israel-hezbollah-commander
 - Commons File: https://commons.wikimedia.org/wiki/File:Map_of_Lebanon.png
