@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#ffffff" stroke="#ccc"/>
+  <text x="300" y="40" font-family="sans-serif" font-size="18" text-anchor="middle">Nómina mensual de pensiones (millones €)</text>
+  <line x1="50" y1="350" x2="550" y2="350" stroke="#333"/>
+  <line x1="50" y1="50" x2="50" y2="350" stroke="#333"/>
+  <rect x="100" y="200" width="40" height="150" fill="#4a90d9"/>
+  <rect x="200" y="180" width="40" height="170" fill="#4a90d9"/>
+  <rect x="300" y="160" width="40" height="190" fill="#4a90d9"/>
+  <rect x="400" y="140" width="40" height="210" fill="#4a90d9"/>
+  <text x="120" y="370" font-size="12" text-anchor="middle">Ene</text>
+  <text x="220" y="370" font-size="12" text-anchor="middle">Abr</text>
+  <text x="320" y="370" font-size="12" text-anchor="middle">Ago</text>
+  <text x="420" y="370" font-size="12" text-anchor="middle">Dic</text>
+  <text x="30" y="200" font-size="12" text-anchor="end">14.000</text>
+  <text x="30" y="150" font-size="12" text-anchor="end">14.500</text>
+  <text x="300" y="390" font-size="12" text-anchor="middle">Fuente: Ministerio de Inclusión, Seguridad Social y Migraciones</text>
+</svg>
